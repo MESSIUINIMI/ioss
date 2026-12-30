@@ -13674,6 +13674,7 @@ HOST-SUFFIX,ads-api.kidsnote.com,reject
 HOST-SUFFIX,ads-api.playfun.vn,reject
 HOST-SUFFIX,ads-api.production.nebula-drupal.stuff.co.nz,reject
 HOST-SUFFIX,ads-api.stuff.co.nz,reject
+HOST-SUFFIX,ads-api.tiktok.com,reject
 HOST-SUFFIX,ads-api.twitter.com,reject
 HOST-SUFFIX,ads-api.videy.co,reject
 HOST-SUFFIX,ads-api.x.com,reject
@@ -13735,6 +13736,7 @@ HOST-SUFFIX,ads-sdk.nianticlabs.com,reject
 HOST-SUFFIX,ads-segment-profile-noneu.truecaller.com,reject
 HOST-SUFFIX,ads-server.mxplay.com,reject
 HOST-SUFFIX,ads-service.api.linkme.global,reject
+HOST-SUFFIX,ads-sg.tiktok.com,reject
 HOST-SUFFIX,ads-static.phonepe.com,reject
 HOST-SUFFIX,ads-stats.com,reject
 HOST-SUFFIX,ads-t.ru,reject
@@ -26792,7 +26794,6 @@ HOST-SUFFIX,appserver-ap.com,reject
 HOST-SUFFIX,appserver-cp.com,reject
 HOST-SUFFIX,appservices.comcsoft.com,reject
 HOST-SUFFIX,appsflybeta.biz,reject
-HOST-SUFFIX,appsflyersdk.com,reject
 HOST-SUFFIX,appshelf.ttpsdk.info,reject
 HOST-SUFFIX,appslime.com,reject
 HOST-SUFFIX,appsmall.mobi,reject
@@ -95756,7 +95757,6 @@ HOST-SUFFIX,gets.faz.net,reject
 HOST-SUFFIX,gets.myoyster.mx,reject
 HOST-SUFFIX,getscoutapp.com,reject
 HOST-SUFFIX,getscriptjs.com,reject
-HOST-SUFFIX,getsentry.com,reject
 HOST-SUFFIX,getsgroup.cn,reject
 HOST-SUFFIX,getsharedstore.com,reject
 HOST-SUFFIX,getshowads.com,reject
@@ -212666,7 +212666,6 @@ HOST-SUFFIX,sentinelol.com,reject
 HOST-SUFFIX,sentinelp.com,reject
 HOST-SUFFIX,sentinelpro.com,reject
 HOST-SUFFIX,sentrapromosi.com,reject
-HOST-SUFFIX,sentry-cdn.com,reject
 HOST-SUFFIX,sentry-cdn.top,reject
 HOST-SUFFIX,sentry-ng.g.smailru.net,reject
 HOST-SUFFIX,sentry.alaatv.com,reject
@@ -212676,7 +212675,6 @@ HOST-SUFFIX,sentry.basalam.com,reject
 HOST-SUFFIX,sentry.cafebazaar.org,reject
 HOST-SUFFIX,sentry.d.mi.com,reject
 HOST-SUFFIX,sentry.d.xiaomi.net,reject
-HOST-SUFFIX,sentry.dev,reject
 HOST-SUFFIX,sentry.dev-my.com,reject
 HOST-SUFFIX,sentry.dev-my.games,reject
 HOST-SUFFIX,sentry.divar.cloud,reject
@@ -307082,14 +307080,12 @@ HOST,adrotate.se,reject
 HOST,ads-4u.com,reject
 HOST,ads-816899299.ap-southeast-1.elb.amazonaws.com,reject
 HOST,ads-api-new-2052271615.ap-northeast-1.elb.amazonaws.com,reject
-HOST,ads-api.tiktok.com,reject
 HOST,ads-b-480313385.us-west-1.elb.amazonaws.com,reject
 HOST,ads-c-1854119718.us-west-1.elb.amazonaws.com,reject
 HOST,ads-elsevier.net,reject
 HOST,ads-for-free.com,reject
 HOST,ads-marketing-vivofs.vivo.com.cn,reject
 HOST,ads-resources-legacy.waze.com,reject
-HOST,ads-sg.tiktok.com,reject
 HOST,ads-shopping.shouqianba.com,reject
 HOST,ads.95516.com,reject
 HOST,ads.admoda.com,reject

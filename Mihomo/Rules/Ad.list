@@ -13674,6 +13674,7 @@
 +.ads-api.playfun.vn
 +.ads-api.production.nebula-drupal.stuff.co.nz
 +.ads-api.stuff.co.nz
++.ads-api.tiktok.com
 +.ads-api.twitter.com
 +.ads-api.videy.co
 +.ads-api.x.com
@@ -13735,6 +13736,7 @@
 +.ads-segment-profile-noneu.truecaller.com
 +.ads-server.mxplay.com
 +.ads-service.api.linkme.global
++.ads-sg.tiktok.com
 +.ads-static.phonepe.com
 +.ads-stats.com
 +.ads-t.ru
@@ -26792,7 +26794,6 @@
 +.appserver-cp.com
 +.appservices.comcsoft.com
 +.appsflybeta.biz
-+.appsflyersdk.com
 +.appshelf.ttpsdk.info
 +.appslime.com
 +.appsmall.mobi
@@ -95756,7 +95757,6 @@
 +.gets.myoyster.mx
 +.getscoutapp.com
 +.getscriptjs.com
-+.getsentry.com
 +.getsgroup.cn
 +.getsharedstore.com
 +.getshowads.com
@@ -212666,7 +212666,6 @@
 +.sentinelp.com
 +.sentinelpro.com
 +.sentrapromosi.com
-+.sentry-cdn.com
 +.sentry-cdn.top
 +.sentry-ng.g.smailru.net
 +.sentry.alaatv.com
@@ -212676,7 +212675,6 @@
 +.sentry.cafebazaar.org
 +.sentry.d.mi.com
 +.sentry.d.xiaomi.net
-+.sentry.dev
 +.sentry.dev-my.com
 +.sentry.dev-my.games
 +.sentry.divar.cloud
@@ -307082,14 +307080,12 @@ adrotate.se
 ads-4u.com
 ads-816899299.ap-southeast-1.elb.amazonaws.com
 ads-api-new-2052271615.ap-northeast-1.elb.amazonaws.com
-ads-api.tiktok.com
 ads-b-480313385.us-west-1.elb.amazonaws.com
 ads-c-1854119718.us-west-1.elb.amazonaws.com
 ads-elsevier.net
 ads-for-free.com
 ads-marketing-vivofs.vivo.com.cn
 ads-resources-legacy.waze.com
-ads-sg.tiktok.com
 ads-shopping.shouqianba.com
 ads.95516.com
 ads.admoda.com
