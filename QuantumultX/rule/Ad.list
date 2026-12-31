@@ -14740,6 +14740,7 @@ HOST-SUFFIX,adsbro.com,reject
 HOST-SUFFIX,adsbtrk.com,reject
 HOST-SUFFIX,adsbuddy.net,reject
 HOST-SUFFIX,adsbuyclick.com,reject
+HOST-SUFFIX,adsbygoogle.com,reject
 HOST-SUFFIX,adsc.wasu.tv,reject
 HOST-SUFFIX,adscads.de,reject
 HOST-SUFFIX,adscale.de,reject
